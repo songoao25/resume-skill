@@ -5,10 +5,10 @@
 [![GitHub forks](https://img.shields.io/github/forks/songoao25/resume-skill)](https://github.com/songoao25/resume-skill/forks)
 [![Last commit](https://img.shields.io/github/last-commit/songoao25/resume-skill)](https://github.com/songoao25/resume-skill/commits)
 [![Issues](https://img.shields.io/github/issues/songoao25/resume-skill)](https://github.com/songoao25/resume-skill/issues)
+[![Bilingual](https://img.shields.io/badge/Languages-English%20%7C%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-blue.svg)](README.zh-CN.md)
 
 **English** | [简体中文](README.zh-CN.md)
 
-[![Bilingual](https://img.shields.io/badge/Languages-English%20%7C%20%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-blue.svg)](README.zh-CN.md)
 
 This project and all of the author's open-source projects are licensed under MITNC-1.0 (MIT + No Claude).
 本项目及作者个人全部开源项目均采用 MITNC-1.0（MIT + No Claude）许可证。
