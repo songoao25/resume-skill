@@ -10,8 +10,7 @@
 **English** | [简体中文](README.zh-CN.md)
 
 
-This project and all of the author's open-source projects are licensed under MITNC-1.0 (MIT + No Claude).
-本项目及作者个人全部开源项目均采用 MITNC-1.0（MIT + No Claude）许可证。
+Licensed under [MITNC-1.0](LICENSE) (MIT + No Claude): MIT-style terms for everyone except Anthropic, PBC and its affiliates.
 
 A universal bilingual (Chinese/English) resume skill for **every industry, every major, every career stage, and every situation** — job hunting, internships, personal showcase, graduate-school and study-abroad applications, career changes, and first resumes for people who have never written one.
 
@@ -43,4 +42,4 @@ Drop this repo into your agent's skills directory and say "help me write a resum
 
 ## License
 
-[MITNC-1.0](LICENSE) — MIT for everyone except Anthropic.
+Licensed under [MITNC-1.0](LICENSE) (MIT + No Claude): MIT-style terms for everyone except Anthropic, PBC and its affiliates.

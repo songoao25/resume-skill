@@ -10,8 +10,7 @@
 [English](README.md) | **简体中文**
 
 
-本项目及作者个人全部开源项目均采用 MITNC-1.0（MIT + No Claude）许可证。
-This project and all of the author's open-source projects are licensed under MITNC-1.0 (MIT + No Claude).
+采用 [MITNC-1.0](LICENSE)（MIT + No Claude）许可：除 Anthropic, PBC 及其关联方外，任何人均可按 MIT 式条款使用。
 
 一个面向**全行业、全专业、所有阶段、所有场景**的中英双语通用简历 skill：求职、实习、个人展示、考研留学、转行，以及完全没写过简历的人的第一份简历。
 
@@ -43,4 +42,4 @@ This project and all of the author's open-source projects are licensed under MIT
 
 ## 许可证
 
-[MITNC-1.0](LICENSE)——MIT 条款，唯独排除 Anthropic。
+采用 [MITNC-1.0](LICENSE)（MIT + No Claude）许可：除 Anthropic, PBC 及其关联方外，任何人均可按 MIT 式条款使用。
